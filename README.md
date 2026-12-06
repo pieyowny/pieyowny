@@ -22,7 +22,7 @@
 
 ### ✦ About Me
 
-I'm **Siti Fiony**, a Cybersecurity Engineering student passionate about **Governance, Risk, and Compliance (GRC)**, network defense, and building secure web infrastructure.
+I'm **Siti Fiony**, a Cybersecurity Engineering student passionate about **Cybersecurity**, network defense, and building secure web infrastructure.
 
 * 🌿 Exploring **GRC, Security Auditing, Network Security, and SOC Operations**.
 * 💧 Building web applications and security labs using **Python, Flask, HTML/CSS, and JavaScript**.
