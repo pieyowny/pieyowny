@@ -35,8 +35,8 @@ I'm **Siti Fiony**, a Cybersecurity Engineering student passionate about **Cyber
 
 <!-- Statistik & Bahasa Pemrograman (Aksen Emerald Green, Cyan, & Soft Pink) -->
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=pieyowny&show_icons=true&hide_border=true&bg_color=00000000&title_color=6EE7B7&icon_color=F9A8D4&text_color=D1FAE5" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pieyowny&layout=compact&hide_border=true&bg_color=00000000&title_color=6EE7B7&text_color=D1FAE5" />
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=pieyowny&show_icons=true&hide_border=true&bg_color=00000000&title_color=6EE7B7&icon_color=F9A8D4&text_color=D1FAE5" />
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=pieyowny&layout=compact&hide_border=true&bg_color=00000000&title_color=6EE7B7&text_color=D1FAE5" />
 </div>
 
 <br/>
